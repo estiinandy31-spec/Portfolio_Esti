@@ -1,0 +1,99 @@
+Here is your **updated professional contact.html** with a **2-column layout**:
+
+* Left side: professional info card
+* Right side: form-style section (first name, last name, email, mobile, send button)
+
+`<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact | Esti Nandy</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-950 text-white font-sans">
+
+  <!-- Navbar -->
+  <nav class="fixed top-0 left-0 w-full bg-gray-900 shadow-lg z-50">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+      <h1 class="text-2xl font-bold text-cyan-400">Esti Nandy</h1>
+
+      <div class="space-x-6 hidden md:flex">
+        <a href="index.html" class="hover:text-cyan-400">Home</a>
+        <a href="about.html" class="hover:text-cyan-400">About</a>
+        <a href="projects.html" class="hover:text-cyan-400">Projects</a>
+        <a href="contact.html" class="text-cyan-400">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Contact Section -->
+  <section class="min-h-screen flex items-center justify-center px-6 pt-28">
+
+    <div class="max-w-6xl w-full grid md:grid-cols-2 gap-10">
+
+      <!-- LEFT SIDE -->
+      <div class="bg-gray-900 border border-gray-800 rounded-3xl p-10 shadow-2xl">
+        <h2 class="text-4xl font-bold text-cyan-400 mb-6">Contact Me</h2>
+
+        <p class="text-gray-300 mb-8 leading-7">
+          Feel free to contact me for projects, collaborations, internships or opportunities.
+        </p>
+
+        <div class="space-y-5">
+          <div>
+            <p class="text-cyan-400 font-semibold">Name</p>
+            <p class="text-gray-300">Esti Nandy</p>
+          </div>
+
+          <div>
+            <p class="text-cyan-400 font-semibold">Education</p>
+            <p class="text-gray-300">BSc in CSE, IIUC</p>
+          </div>
+
+          <div>
+            <p class="text-cyan-400 font-semibold">Email</p>
+            <p class="text-gray-300">esti01@gmail.com</p>
+          </div>
+
+          <div>
+            <p class="text-cyan-400 font-semibold">Phone</p>
+            <p class="text-gray-300">+8801310060812</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- RIGHT SIDE -->
+      <div class="bg-gray-900 border border-gray-800 rounded-3xl p-10 shadow-2xl">
+
+        <h2 class="text-3xl font-bold text-center text-cyan-400 mb-8">
+          Send Message
+        </h2>
+
+        <input type="text" placeholder="First Name"
+          class="w-full mb-4 px-4 py-3 rounded-xl bg-gray-800 focus:outline-none focus:ring-2 focus:ring-cyan-400"/>
+
+        <input type="text" placeholder="Last Name"
+          class="w-full mb-4 px-4 py-3 rounded-xl bg-gray-800 focus:outline-none focus:ring-2 focus:ring-cyan-400"/>
+
+        <input type="email" placeholder="Email"
+          class="w-full mb-4 px-4 py-3 rounded-xl bg-gray-800 focus:outline-none focus:ring-2 focus:ring-cyan-400"/>
+
+        <input type="tel" placeholder="Mobile Number"
+          class="w-full mb-6 px-4 py-3 rounded-xl bg-gray-800 focus:outline-none focus:ring-2 focus:ring-cyan-400"/>
+
+        <a href="mailto:esti01@gmail.com"
+          class="block text-center bg-cyan-500 hover:bg-cyan-600 transition py-3 rounded-xl font-semibold shadow-lg">
+          Send Message
+        </a>
+
+      </div>
+
+    </div>
+
+  </section>
+
+</body>
+</html>
